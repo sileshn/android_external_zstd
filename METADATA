@@ -7,18 +7,18 @@ description: "Zstandard - Fast real-time compression algorithm"
 third_party {
   license_type: RESTRICTED
   security {
-    tag: "NVD-CPE2.3:cpe:/a:facebook:zstandard:1.5.7"
+    tag: "NVD-CPE2.3:cpe:/a:facebook:zstandard:1.6.0"
   }
   last_upgrade_date {
-    year: 2025
-    month: 2
-    day: 25
+    year: 2026
+    month: 12
+    day: 26
   }
   homepage: "https://github.com/facebook/zstd"
   identifier {
     type: "Git"
     value: "https://github.com/facebook/zstd"
-    version: "f8745da6ff1ad1e7bab384bd1f9d742439278e99"
-    closest_version: "v1.5.7"
+    version: "916e8e70b33317d469a41ee837e47317807815c8"
+    closest_version: "v1.6.0"
   }
 }
